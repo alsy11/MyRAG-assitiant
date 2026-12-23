@@ -1,0 +1,2658 @@
+{
+  "大圣": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 2,
+    "update_time": 1797578600,
+    "create_time": 1797324693,
+    "_id": "大圣"
+  },
+  "丹凤": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "update_time": 1797578600,
+    "create_time": 1797324701,
+    "_id": "丹凤"
+  },
+  "虎": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "update_time": 1797578600,
+    "create_time": 1797324706,
+    "_id": "虎"
+  },
+  "龙": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "update_time": 1797578600,
+    "create_time": 1797324706,
+    "_id": "龙"
+  },
+  "猪八戒": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 5,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "猪八戒"
+  },
+  "牛魔王": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "牛魔王"
+  },
+  "孙行者": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 5,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "孙行者"
+  },
+  "唐僧": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "唐僧"
+  },
+  "沙流精": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "沙流精"
+  },
+  "罗刹女": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 5,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "罗刹女"
+  },
+  "芭蕉扇": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 7,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "芭蕉扇"
+  },
+  "辟水金睛兽": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "辟水金睛兽"
+  },
+  "乱石山碧波潭": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "乱石山碧波潭"
+  },
+  "芭蕉洞": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "芭蕉洞"
+  },
+  "铁棒": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "铁棒"
+  },
+  "七十二变": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "七十二变"
+  },
+  "蛟精龙精": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "蛟精龙精"
+  },
+  "宝剑": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-000",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "宝剑"
+  },
+  "孙大圣": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "孙大圣"
+  },
+  "牛王": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 10,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "牛王"
+  },
+  "定风丹": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "定风丹"
+  },
+  "金箍棒": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "金箍棒"
+  },
+  "双刃青锋": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "双刃青锋"
+  },
+  "蟭蟟虫": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "蟭蟟虫"
+  },
+  "孙悟空": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "孙悟空"
+  },
+  "火焰山土地": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 3,
+    "update_time": 1797575172,
+    "create_time": 1797575166,
+    "_id": "火焰山土地"
+  },
+  "沙悟净": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "沙悟净"
+  },
+  "积雷山": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-002",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "积雷山"
+  },
+  "八戒": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 8,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "八戒"
+  },
+  "土地": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 8,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "土地"
+  },
+  "唐三藏": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "唐三藏"
+  },
+  "火焰山": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 5,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "火焰山"
+  },
+  "罗刹": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "罗刹"
+  },
+  "钉钯": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "钉钯"
+  },
+  "九齿钉钯": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "九齿钉钯"
+  },
+  "西天取经": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "西天取经"
+  },
+  "阴兵": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "阴兵"
+  },
+  "土地引路": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "土地引路"
+  },
+  "天蓬": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "天蓬"
+  },
+  "东方": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "东方"
+  },
+  "钱长": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "钱长"
+  },
+  "魔王": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "魔王"
+  },
+  "积雷山摩云洞": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "积雷山摩云洞"
+  },
+  "土地阴兵": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "土地阴兵"
+  },
+  "玉面公主": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "玉面公主"
+  },
+  "丫鬟": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "丫鬟"
+  },
+  "守门小妖": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "守门小妖"
+  },
+  "雷公嘴汉子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "雷公嘴汉子"
+  },
+  "长嘴大耳的和尚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "长嘴大耳的和尚"
+  },
+  "外护大小头目": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "外护大小头目"
+  },
+  "钯": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "钯"
+  },
+  "行者": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 4,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "行者"
+  },
+  "师父": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "师父"
+  },
+  "扇子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 3,
+    "update_time": 1797575172,
+    "create_time": 1797575166,
+    "_id": "扇子"
+  },
+  "翠云山芭蕉洞": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "翠云山芭蕉洞"
+  },
+  "西方": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "西方"
+  },
+  "老孙": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "老孙"
+  },
+  "哥哥": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "哥哥"
+  },
+  "呆子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "呆子"
+  },
+  "牛儿": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "牛儿"
+  },
+  "地煞变": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "地煞变"
+  },
+  "西行取经": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "西行取经"
+  },
+  "龙华宴": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "龙华宴"
+  },
+  "盂兰会": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "盂兰会"
+  },
+  "极乐天": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "极乐天"
+  },
+  "摩云洞": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "摩云洞"
+  },
+  "铁棍": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-006"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "铁棍"
+  },
+  "洞门": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "洞门"
+  },
+  "天鹅": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-007",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "天鹅"
+  },
+  "海东青": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "海东青"
+  },
+  "黄鹰": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "黄鹰"
+  },
+  "乌凤": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "乌凤"
+  },
+  "白鹤": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "白鹤"
+  },
+  "香獐": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "香獐"
+  },
+  "饿虎": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "饿虎"
+  },
+  "金钱花斑大豹": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "金钱花斑大豹"
+  },
+  "金眼狻猊": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "金眼狻猊"
+  },
+  "人熊": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "人熊"
+  },
+  "赖象": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "赖象"
+  },
+  "大白牛": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "大白牛"
+  },
+  "金头揭谛": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "金头揭谛"
+  },
+  "六甲六丁": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 3,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "六甲六丁"
+  },
+  "一十八位护教伽蓝": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "一十八位护教伽蓝"
+  },
+  "黄婆": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "黄婆"
+  },
+  "元老": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "元老"
+  },
+  "木母": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "木母"
+  },
+  "虚空一切神众": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "虚空一切神众"
+  },
+  "翠云山": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-009",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "翠云山"
+  },
+  "玉面狸精": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "玉面狸精"
+  },
+  "群妖": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "群妖"
+  },
+  "众神": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "众神"
+  },
+  "牛王娘子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-010"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "牛王娘子"
+  },
+  "齐天大圣": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "齐天大圣"
+  },
+  "牛君": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "牛君"
+  },
+  "过鸟": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "过鸟"
+  },
+  "游鱼": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "游鱼"
+  },
+  "鬼": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "鬼"
+  },
+  "神": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "神"
+  },
+  "五台山秘魔岩泼法金刚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "五台山秘魔岩泼法金刚"
+  },
+  "峨眉山清凉洞胜至金刚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "峨眉山清凉洞胜至金刚"
+  },
+  "须弥山摩耳崖毗卢沙门大力金刚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "须弥山摩耳崖毗卢沙门大力金刚"
+  },
+  "昆仑山金霞岭不坏尊王永住金刚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "昆仑山金霞岭不坏尊王永住金刚"
+  },
+  "托塔李天王": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "托塔李天王"
+  },
+  "哪吒太子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "哪吒太子"
+  },
+  "释迦牟尼佛祖": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "释迦牟尼佛祖"
+  },
+  "玉帝": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "玉帝"
+  },
+  "如来": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "如来"
+  },
+  "鱼肚药叉": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "鱼肚药叉"
+  },
+  "巨灵神将": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "巨灵神将"
+  },
+  "西天大雷音寺": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "西天大雷音寺"
+  },
+  "佛兵天将": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "佛兵天将"
+  },
+  "佛老": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-012"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "佛老"
+  },
+  "哪吒": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "哪吒"
+  },
+  "托塔天王": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "托塔天王"
+  },
+  "照妖镜": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "照妖镜"
+  },
+  "火轮儿": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "火轮儿"
+  },
+  "缚妖索子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "缚妖索子"
+  },
+  "芭蕉扇子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "芭蕉扇子"
+  },
+  "四大金刚": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "四大金刚"
+  },
+  "六丁六甲": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "六丁六甲"
+  },
+  "护教伽蓝": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "护教伽蓝"
+  },
+  "佛家": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "佛家"
+  },
+  "菩萨": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-013"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "菩萨"
+  },
+  "三藏": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "三藏"
+  },
+  "沙僧": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014",
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 2,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "沙僧"
+  },
+  "哪吒三太子": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "哪吒三太子"
+  },
+  "佛旨": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "佛旨"
+  },
+  "毗卢帽": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "毗卢帽"
+  },
+  "袈裟": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "袈裟"
+  },
+  "过往众神": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "过往众神"
+  },
+  "过往神祇": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "过往神祇"
+  },
+  "护卫神兵": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "护卫神兵"
+  },
+  "悟净": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "悟净"
+  },
+  "二师兄": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "二师兄"
+  },
+  "大师兄": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "大师兄"
+  },
+  "大道": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-014"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "大道"
+  },
+  "正果": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "正果"
+  },
+  "东土": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "东土"
+  },
+  "土地方": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "土地方"
+  },
+  "经藏": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-015"
+    ],
+    "count": 1,
+    "create_time": 1797575166,
+    "update_time": 1797575166,
+    "_id": "经藏"
+  },
+  "众妖": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797575172,
+    "update_time": 1797575172,
+    "_id": "众妖"
+  },
+  "老故人": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575172,
+    "update_time": 1797575172,
+    "_id": "老故人"
+  },
+  "战斗": {
+    "chunk_ids": [
+      "doc-65d497e65dfdb197625820f30e8bb733-chunk-011"
+    ],
+    "count": 1,
+    "create_time": 1797575172,
+    "update_time": 1797575172,
+    "_id": "战斗"
+  },
+  "高祖": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "高祖"
+  },
+  "光武帝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "光武帝"
+  },
+  "献帝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "献帝"
+  },
+  "桓帝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "桓帝"
+  },
+  "灵帝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "灵帝"
+  },
+  "窦武": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "窦武"
+  },
+  "陈蕃": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "陈蕃"
+  },
+  "曹节": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "曹节"
+  },
+  "蔡邕": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "蔡邕"
+  },
+  "张让": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张让"
+  },
+  "赵忠": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "赵忠"
+  },
+  "封谞": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000",
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "封谞"
+  },
+  "段圭": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "段圭"
+  },
+  "侯览": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "侯览"
+  },
+  "蹇硕": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "蹇硕"
+  },
+  "程旷": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "程旷"
+  },
+  "夏恽": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "夏恽"
+  },
+  "郭胜": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "郭胜"
+  },
+  "十常侍": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "十常侍"
+  },
+  "秦": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "秦"
+  },
+  "楚": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "楚"
+  },
+  "汉": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉"
+  },
+  "三国": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "三国"
+  },
+  "洛阳": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "洛阳"
+  },
+  "温德殿": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "温德殿"
+  },
+  "玉堂": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "玉堂"
+  },
+  "五原山岸": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "五原山岸"
+  },
+  "天下大势": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "天下大势"
+  },
+  "妇寺干政": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "妇寺干政"
+  },
+  "盗贼蜂起": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "盗贼蜂起"
+  },
+  "张角": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-002",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 4,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张角"
+  },
+  "张宝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 4,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张宝"
+  },
+  "张梁": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 4,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张梁"
+  },
+  "南华老仙": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "南华老仙"
+  },
+  "马元义": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "马元义"
+  },
+  "封胥": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "封胥"
+  },
+  "唐周": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "唐周"
+  },
+  "何进": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "何进"
+  },
+  "卢植": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-002",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 4,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "卢植"
+  },
+  "皇甫嵩": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 4,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "皇甫嵩"
+  },
+  "朱隽": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "朱隽"
+  },
+  "钜鹿郡": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "钜鹿郡"
+  },
+  "太平要术": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "太平要术"
+  },
+  "大贤良师": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "大贤良师"
+  },
+  "天平道人": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "天平道人"
+  },
+  "黄巾": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001",
+      "doc-178d532d4e4bae613b49241221358228-chunk-003",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "黄巾"
+  },
+  "汉朝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉朝"
+  },
+  "三十六方": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "三十六方"
+  },
+  "中平元年": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "中平元年"
+  },
+  "幽州": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "幽州"
+  },
+  "刘焉": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘焉"
+  },
+  "邹靖": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "邹靖"
+  },
+  "涿县": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "涿县"
+  },
+  "刘备": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002",
+      "doc-178d532d4e4bae613b49241221358228-chunk-003",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘备"
+  },
+  "刘胜": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘胜"
+  },
+  "刘贞": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘贞"
+  },
+  "刘雄": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘雄"
+  },
+  "刘弘": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘弘"
+  },
+  "楼桑村": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "楼桑村"
+  },
+  "刘元起": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刘元起"
+  },
+  "郑玄": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "郑玄"
+  },
+  "公孙瓒": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "公孙瓒"
+  },
+  "汉景帝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉景帝"
+  },
+  "汉鲁恭王": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉鲁恭王"
+  },
+  "汉武": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉武"
+  },
+  "江夏竟陵": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "江夏竟陵"
+  },
+  "涿鹿亭侯": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "涿鹿亭侯"
+  },
+  "大桑树": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "大桑树"
+  },
+  "相者": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "相者"
+  },
+  "张飞": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-003",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-005",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 5,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张飞"
+  },
+  "关羽": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-003",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "关羽"
+  },
+  "涿郡": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-003",
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "涿郡"
+  },
+  "河东解良": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "河东解良"
+  },
+  "桃园": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "桃园"
+  },
+  "张世平": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "张世平"
+  },
+  "苏双": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "苏双"
+  },
+  "程远志": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-005",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "程远志"
+  },
+  "邓茂": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "邓茂"
+  },
+  "青龙偃月刀": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "青龙偃月刀"
+  },
+  "丈八点钢矛": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "丈八点钢矛"
+  },
+  "双股剑": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "双股剑"
+  },
+  "黄巾贼": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004",
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "黄巾贼"
+  },
+  "大兴山": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "大兴山"
+  },
+  "乌牛白马": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "乌牛白马"
+  },
+  "皇天后土": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "皇天后土"
+  },
+  "乡勇": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "乡勇"
+  },
+  "镔铁": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "镔铁"
+  },
+  "太守": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "太守"
+  },
+  "云长": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "云长"
+  },
+  "大刀": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "大刀"
+  },
+  "矛": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "矛"
+  },
+  "刀": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "刀"
+  },
+  "英雄露颖在今朝": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-005"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "英雄露颖在今朝"
+  },
+  "玄德": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "玄德"
+  },
+  "龚景": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "龚景"
+  },
+  "青州": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "青州"
+  },
+  "广宗": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "广宗"
+  },
+  "颍川": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006",
+      "doc-178d532d4e4bae613b49241221358228-chunk-008",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 3,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "颍川"
+  },
+  "长社": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "长社"
+  },
+  "青州太守龚景牒文": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-006"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "青州太守龚景牒文"
+  },
+  "儁": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "儁"
+  },
+  "嵩": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "嵩"
+  },
+  "贼": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "贼"
+  },
+  "贼寨": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "贼寨"
+  },
+  "火攻": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-007"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "火攻"
+  },
+  "曹操": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "曹操"
+  },
+  "曹嵩": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "曹嵩"
+  },
+  "曹腾": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "曹腾"
+  },
+  "夏侯氏": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "夏侯氏"
+  },
+  "阿瞒": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "阿瞒"
+  },
+  "吉利": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "吉利"
+  },
+  "桥玄": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "桥玄"
+  },
+  "何颙": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "何颙"
+  },
+  "许劭": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "许劭"
+  },
+  "朱儁": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008",
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 2,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "朱儁"
+  },
+  "沛国谯郡": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "沛国谯郡"
+  },
+  "五色棒": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "五色棒"
+  },
+  "中常侍": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "中常侍"
+  },
+  "骑都尉": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "骑都尉"
+  },
+  "孝廉": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "孝廉"
+  },
+  "洛阳北都尉": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "洛阳北都尉"
+  },
+  "曹操叔父": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "曹操叔父"
+  },
+  "顿丘令": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "顿丘令"
+  },
+  "郎": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "郎"
+  },
+  "南阳": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "南阳"
+  },
+  "汝南": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汝南"
+  },
+  "一彪军马": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-008"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "一彪军马"
+  },
+  "关公": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "关公"
+  },
+  "左丰": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "左丰"
+  },
+  "董卓": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "董卓"
+  },
+  "汉军": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "汉军"
+  },
+  "黄巾军": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "黄巾军"
+  },
+  "朝廷": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "朝廷"
+  },
+  "槛车": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-009"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "槛车"
+  },
+  "三十律方": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "三十律方"
+  },
+  "马匹": {
+    "chunk_ids": [
+      "doc-178d532d4e4bae613b49241221358228-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1797578677,
+    "update_time": 1797578677,
+    "_id": "马匹"
+  }
+}

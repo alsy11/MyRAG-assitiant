@@ -1,0 +1,78 @@
+{
+  "$meta/storage_identity": {
+    "schema_version": 1,
+    "updated_at": "2026-12-08T05:17:25.915365+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "uuid": "8db4a3cf-0c61-4c5e-8882-6dc8278170d1"
+    },
+    "create_time": 1796707045,
+    "update_time": 1796707045,
+    "_id": "$meta/storage_identity"
+  },
+  "$meta/json_shard": {
+    "schema_version": 1,
+    "updated_at": "2026-12-08T05:17:25.915385+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "workspace": ""
+    },
+    "create_time": 1796707045,
+    "update_time": 1796707045,
+    "_id": "$meta/json_shard"
+  },
+  "$default/embedding/entities": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-12-08T05:17:25.947660+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-v4",
+      "dim": 1024,
+      "origin": "empty"
+    },
+    "create_time": 1796707045,
+    "update_time": 1796707045,
+    "_id": "$default/embedding/entities"
+  },
+  "$default/embedding/relationships": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-12-08T05:17:25.963468+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-v4",
+      "dim": 1024,
+      "origin": "empty"
+    },
+    "create_time": 1796707045,
+    "update_time": 1796707045,
+    "_id": "$default/embedding/relationships"
+  },
+  "$default/embedding/chunks": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-12-08T05:17:25.975633+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-v4",
+      "dim": 1024,
+      "origin": "empty"
+    },
+    "create_time": 1796707045,
+    "update_time": 1796707045,
+    "_id": "$default/embedding/chunks"
+  },
+  "$default/corpus_version": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-12-18T07:24:45.163253+00:00",
+    "updated_by": "lightrag.pipeline",
+    "value": {
+      "token": "4e8591d51fb44994bb944d499c1c6641"
+    },
+    "update_time": 1797578685,
+    "create_time": 1796708649,
+    "_id": "$default/corpus_version"
+  }
+}
